@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    background-image:
+        radial-gradient(#f8c9da 1.5px, transparent 1.5px),
+        radial-gradient(#fce0e9 1.5px, transparent 1.5px);
+    background-size: 35px 35px, 55px 55px;
+    background-position: 0 0, 15px 15px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    position: relative;
+    background-color: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 18px;
+    border: 2px solid #f9d5e2;
+    box-shadow: 0 6px 20px rgba(220, 120, 160, 0.18);
+}
+
+/* Hiasan sudut */
+.container::before {
+    content: "🌷";
+    position: absolute;
+    top: -23px;
+    right: 20px;
+    font-size: 32px;
+    transform: rotate(12deg);
+}
+
+.container::after {
+    content: "🦋";
+    position: absolute;
+    bottom: -22px;
+    left: 18px;
+    font-size: 30px;
+    transform: rotate(-12deg);
+}
+
+h1 {
+    text-align: center;
+    color: #d96b96;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+h1::before {
+    content: "✧";
+    color: #ed9fbd;
+    font-size: 22px;
+    margin-right: 9px;
+}
+
+h1::after {
+    content: "✧";
+    color: #ed9fbd;
+    font-size: 22px;
+    margin-left: 9px;
+}
+
+.deskripsi {
+    text-align: center;
+    color: #a88b98;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 7px;
+    color: #a65e7b;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #f1c5d5;
+    border-radius: 9px;
+    font-size: 15px;
+    background-color: #fffafd;
+    color: #66505a;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #e88bad;
+    box-shadow: 0 0 0 3px rgba(232, 139, 173, 0.13);
+}
+
+button {
+    padding: 13px;
+    background: linear-gradient(135deg, #efa2bd, #df78a0);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button::after {
+    content: " ✨";
+}
+
+button:hover {
+    background: linear-gradient(135deg, #e78bad, #d96b96);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(217, 107, 150, 0.2);
+}
+
+#hasil {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #80566a;
+}
